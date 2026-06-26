@@ -1,1 +1,5 @@
-
+# Simple Arithmetic
+Num1 = 8
+Num2 = 240
+print(Num1 + Num2)
+248
